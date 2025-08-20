@@ -1,0 +1,4 @@
+percorre grafo andando pelos arcos de um vértice ao outro
+
+cada arco é percorrido no máximo, uma vez
+
