@@ -1,12 +1,23 @@
 from collections import deque
+import numpy as np
 
 class BuscaLargura():
-    def __init__(self, matriz):
-        self.matriz = matriz
+    def __init__(self, linhas=3, colunas=3):
+        self.linhas = linhas
+        self.colunas = colunas
     
-    def BFS(self):
-        visitados = set()
-        fila = deque()
-        print(fila, type(fila))
+    def criar_matriz(self):
+        """Cria uma matriz 3x3, com números entre 0 à 9"""
+        matriz_preenchida = np.random.randint(10, size=(self.linhas, self.colunas))
+        return matriz_preenchida
+    
+    def main(self):
+        self.criar_matriz()
+        visitados: set = set()
+        fila: deque = deque()
+        comprimento = 0
         
-Grafo_BFS(1, 2).a()
+        # Enquanto a fila não for vazia
+        while fila:
+            pass
+        
