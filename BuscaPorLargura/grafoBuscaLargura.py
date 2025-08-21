@@ -12,7 +12,7 @@ class BuscaLargura():
         print(matriz_preenchida)
         return matriz_preenchida
     
-    def exec(self):
+    def execBFS(self):
         """Executa o processo de busca por largura."""
         matriz = self.criar_matriz()
         visitados: set = set()
