@@ -15,7 +15,7 @@ class BuscaCustoUniforme:
     def dentro_limites(self, x, y):
         return 0 <= x < self.linhas and 0 <= y < self.colunas
 
-    def execA(self):
+    def execUCS(self):
         """Busca o caminho de menor custo usando UCS."""
         
         matriz = self.criar_matriz()

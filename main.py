@@ -14,14 +14,14 @@ class Algoritmos(BuscaLargura, BuscaProfundidade, BuscaCustoUniforme):
     def DFS(self):
         return super().execDFS()
     
-    def A(self):
-        return super().execA()
+    def UCS(self):
+        return super().execUCS()
 
 
 def main():
     # return Algoritmos().BFS()
     # return Algoritmos().DFS()
-    return Algoritmos().A()
+    return Algoritmos().UCS()
     
 
 if __name__ == '__main__':
