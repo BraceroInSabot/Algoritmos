@@ -2,6 +2,7 @@ import numpy as np
 
 class BuscaProfundidade():
     def __init__(self, linhas=3, colunas=3):
+        super().__init__() 
         self.linhas = linhas
         self.colunas = colunas
 
